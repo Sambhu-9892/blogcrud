@@ -1,0 +1,6 @@
+# Local Cloudflare Worker preview values. Copy to .dev.vars (gitignored).
+APP_URL=http://localhost:8787
+SESSION_SECRET=replace-with-at-least-32-random-characters
+SESSION_TTL_DAYS=7
+STORAGE_DRIVER=r2
+MAX_UPLOAD_BYTES=5242880
